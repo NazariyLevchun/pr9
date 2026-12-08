@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- Практична робота №9. Тема 15: Сторінка клінінгової компанії (адаптивна верстка). Автор: Левчун Назарій, група 21-ІСТ -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Клінінгова компанія «БлискДім»: види прибирання, прайс на послуги та відгуки клієнтів.">
+  <title>БлискДім – клінінгова компанія</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#top">Блиск<span>Дім</span></a>
+    <nav class="nav" id="nav">
+      <a href="#services">Види прибирання</a>
+      <a href="#prices">Прайс</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <h1>Чистота, яку видно одразу</h1>
+      <p>Прибирання квартир, будинків і офісів у Луцьку</p>
+      <div class="hero-buttons">
+        <a class="btn" href="#prices">Дізнатися ціну</a>
+        <a class="btn btn-light" href="#services">Наші послуги</a>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Види прибирання</h2>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/></svg>
+          <h3>Підтримувальне</h3>
+          <p>Регулярне прибирання: підлога, пил, санвузол, кухня.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22L24 6l18 16v20H6z"/><path d="M19 42V28h10v14"/></svg>
+          <h3>Генеральне</h3>
+          <p>Глибоке прибирання всього житла, включно з важкодоступними місцями.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h24v8H8z"/><path d="M32 18h8v10H24v6"/><path d="M21 34h6v10h-6z"/></svg>
+          <h3>Після ремонту</h3>
+          <p>Прибирання будівельного пилу, плівки та залишків розчину.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h36v36H6z"/><path d="M24 6v36M6 24h36"/></svg>
+          <h3>Миття вікон</h3>
+          <p>Вікна, рами та підвіконня без розводів, також балкони.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h32v14H8z"/><path d="M12 20v-6h24v6"/><path d="M12 34v6M36 34v6"/></svg>
+          <h3>Хімчистка меблів</h3>
+          <p>Чистка диванів, крісел і матраців професійним обладнанням.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V10h20v34"/><path d="M30 20h8v24"/><path d="M15 16h4M21 16h4M15 24h4M21 24h4M15 32h4M21 32h4"/></svg>
+          <h3>Прибирання офісів</h3>
+          <p>Щоденне або щотижневе прибирання офісів і магазинів.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="prices">
+      <h2>Прайс на послуги</h2>
+      <div class="prices">
+        <article class="plan" data-plan="basic">
+          <h3>Базове</h3>
+          <p class="price">від 35 грн<small>/м²</small></p>
+          <ul>
+            <li>Миття підлоги</li>
+            <li>Витирання пилу</li>
+            <li>Прибирання санвузла</li>
+          </ul>
+          <a class="btn plan-btn" href="#calculator" data-plan="basic">Замовити</a>
+        </article>
+        <article class="plan featured" data-plan="general">
+          <span class="badge">Популярне</span>
+          <h3>Генеральне</h3>
+          <p class="price">від 60 грн<small>/м²</small></p>
+          <ul>
+            <li>Усе з базового</li>
+            <li>Миття вікон і дверей</li>
+            <li>Чистка техніки зсередини</li>
+          </ul>
+          <a class="btn plan-btn" href="#calculator" data-plan="general">Замовити</a>
+        </article>
+        <article class="plan" data-plan="repair">
+          <h3>Після ремонту</h3>
+          <p class="price">від 85 грн<small>/м²</small></p>
+          <ul>
+            <li>Видалення будівельного пилу</li>
+            <li>Відмивання плитки та сантехніки</li>
+            <li>Вивезення сміття</li>
+          </ul>
+          <a class="btn plan-btn" href="#calculator" data-plan="repair">Замовити</a>
+        </article>
+      </div>
+
+      <h3 class="table-title">Додаткові послуги</h3>
+      <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr><th>Послуга</th><th>Ціна</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Миття одного вікна</td><td>від 120 грн</td></tr>
+          <tr><td>Хімчистка дивана</td><td>від 600 грн</td></tr>
+          <tr><td>Миття холодильника</td><td>від 250 грн</td></tr>
+          <tr><td>Прибирання балкона</td><td>від 300 грн</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+
+    <section class="section" id="calculator">
+      <h2>Калькулятор вартості</h2>
+      <div class="calc">
+        <form class="calc-form" id="calcForm">
+          <label>Тип прибирання
+            <select id="cleanType">
+              <option value="basic">Базове – 35 грн/м²</option>
+              <option value="general">Генеральне – 60 грн/м²</option>
+              <option value="repair">Після ремонту – 85 грн/м²</option>
+            </select>
+          </label>
+          <label>Площа, м²
+            <input type="number" id="area" value="50" min="10" max="500" inputmode="numeric">
+          </label>
+          <fieldset>
+            <legend>Додаткові послуги</legend>
+            <label class="check"><input type="checkbox" value="600"> Хімчистка дивана (+600 грн)</label>
+            <label class="check"><input type="checkbox" value="250"> Миття холодильника (+250 грн)</label>
+            <label class="check"><input type="checkbox" value="300"> Прибирання балкона (+300 грн)</label>
+          </fieldset>
+        </form>
+        <div class="calc-result">
+          <p>Орієнтовна вартість</p>
+          <p class="total" id="total">1 750 грн</p>
+          <p class="calc-note" id="calcNote">Розрахунок оновлюється автоматично</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <h2>Відгуки клієнтів</h2>
+      <div class="reviews">
+        <article class="review">
+          <div class="author"><span class="avatar">О</span><div><strong>Олена К.</strong><span class="stars">★★★★★</span></div></div>
+          <p>Прибирали квартиру після ремонту. Усе блищить, пилу не залишилось. Приїхали вчасно, дякую!</p>
+        </article>
+        <article class="review">
+          <div class="author"><span class="avatar">А</span><div><strong>Андрій М.</strong><span class="stars">★★★★★</span></div></div>
+          <p>Замовляємо прибирання офісу щотижня. Ввічливі працівники та чесна ціна.</p>
+        </article>
+        <article class="review">
+          <div class="author"><span class="avatar">І</span><div><strong>Ірина П.</strong><span class="stars">★★★★☆</span></div></div>
+          <p>Хімчистка дивана пройшла чудово, плями зникли. Наступного разу замовлю генеральне прибирання.</p>
+        </article>
+      </div>
+
+      <form class="review-form" id="reviewForm">
+        <h3>Залишити відгук</h3>
+        <div class="review-row">
+          <input type="text" id="reviewName" placeholder="Ваше ім’я" maxlength="30" autocomplete="name">
+          <select id="reviewRating">
+            <option value="5">5 – чудово</option>
+            <option value="4">4 – добре</option>
+            <option value="3">3 – нормально</option>
+            <option value="2">2 – погано</option>
+            <option value="1">1 – жахливо</option>
+          </select>
+        </div>
+        <textarea id="reviewText" rows="3" placeholder="Ваш відгук" maxlength="200"></textarea>
+        <p class="form-error" id="reviewError"></p>
+        <button class="btn" type="submit">Додати відгук</button>
+      </form>
+    </section>
+
+    <section class="cta" id="contacts">
+      <h2>Замовте прибирання вже сьогодні</h2>
+      <p>Зателефонуйте – розрахуємо вартість за 5 хвилин</p>
+      <a class="btn btn-light" href="tel:+380000000000">+380 00 000 00 00</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 БлискДім · Луцьк</p>
+    <p>info@blyskdim.example.com · Пн–Нд, 8:00–20:00</p>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" hidden>↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
